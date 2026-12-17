@@ -61,6 +61,19 @@ Automated deployment is configured through GitHub Actions:
 - Website files are uploaded as a Pages artifact.
 - GitHub Pages deploys the latest version automatically.
 
+## Futuristic Redesign (`futuristic-redesign` branch)
+
+A full visual redesign with the same content, built with plain HTML, CSS and JavaScript (no frameworks, no build step):
+
+- `index.html` — markup and content
+- `css/style.css` — all styling and animations
+- `js/main.js` — canvas globe/neural mesh, boot sequence, terminal, filters, gallery
+- `assets/img/` — optimized portrait and travel photos (replaces the old embedded base64 images)
+
+Highlights: boot sequence, interactive 3D globe and particle network, click shockwaves, custom cursor, tilt/spotlight cards, `Ctrl+K` terminal, accent themes, collapsible experience logs, skill and credential filters, fullscreen photo gallery. Try the Konami code. 
+
+Preview locally: `python -m http.server` and open http://localhost:8000
+
 ## Connect With Me
 
 - **Portfolio:** [Visit Website](https://anilarr.github.io/Anil-Rathod-Portfolio/)
