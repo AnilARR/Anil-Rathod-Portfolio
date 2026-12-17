@@ -26,6 +26,7 @@
   --nav-h: 68px;
 }
 
+html[data-accent="cyan"]    { --a-rgb: 0, 240, 255;  --b-rgb: 124, 92, 255; --c-rgb: 255, 46, 151; }
 html[data-accent="magenta"] { --a-rgb: 255, 46, 151; --b-rgb: 168, 85, 247; --c-rgb: 0, 240, 255; }
 html[data-accent="lime"]    { --a-rgb: 157, 255, 0;  --b-rgb: 0, 229, 160;  --c-rgb: 0, 200, 255; }
 html[data-accent="amber"]   { --a-rgb: 255, 179, 0;  --b-rgb: 255, 94, 58;  --c-rgb: 255, 226, 122; }
@@ -712,3 +713,11 @@ footer { padding: 4rem 0 2.6rem; border-top: 1px solid var(--line); background: 
   *, *::before, *::after { animation-duration: .001s !important; animation-iteration-count: 1 !important; transition-duration: .001s !important; scroll-behavior: auto !important; }
   .ticker-track { animation: none; }
 }
+
+/* Accent picker inside the fullscreen menu (visible on every screen size, essential on mobile) */
+.menu-theme { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 1rem; margin-top: .6rem; font-family: var(--mono); font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.menu-picker { display: flex !important; gap: .9rem; padding: .7rem 1rem; }
+.menu-picker button { width: 28px; height: 28px; }
+@media (max-width: 759px) { .menu-theme { order: -1; margin: 0 0 .4rem; } }
+.brand-hex polygon:first-child { stroke: var(--a); fill: rgba(var(--a-rgb), .08); }
+.brand-hex polygon:last-child { stroke: var(--b); }
