@@ -702,7 +702,7 @@
   const term = $('#term'), tout = $('#termOut'), tin = $('#termIn'), tsug = $('#termSugg');
   const hist = []; let hi = 0;
   const SEC = { about: 'about', expertise: 'expertise', projects: 'featured-projects', experience: 'experience', skills: 'technology', github: 'github', awards: 'testimonials', education: 'education', certs: 'certifications', certifications: 'certifications', hobbies: 'beyond', travel: 'travel', contact: 'contact', home: 'hero' };
-  const LINKS = { resume: 'https://drive.google.com/file/d/1QZ9t04rroDJehf5QU-4dBhGcUmPaxwQe/view?usp=sharing', linkedin: 'https://www.linkedin.com/in/anil-rathod-981bb612a/', github: 'https://github.com/AnilARR', email: 'mailto:anilrathod.ar716@gmail.com' };
+  const LINKS = { resume: 'https://drive.google.com/file/d/1MWuKUV-iUnVL9RCOoygH-LE2pmSTW9-d/view?usp=drive_link', linkedin: 'https://www.linkedin.com/in/anil-rathod-981bb612a/', github: 'https://github.com/AnilARR', email: 'mailto:anilrathod.ar716@gmail.com' };
   const esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
   function print(html, cls) { const d = document.createElement('div'); if (cls) d.className = cls; d.innerHTML = html; tout.append(d); tout.scrollTop = tout.scrollHeight; }
   const CMDS = {
