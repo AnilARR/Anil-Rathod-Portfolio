@@ -813,7 +813,7 @@
   /* ----------------------------------------------------------------- init */
   function init() {
     readColors();
-    const saved = store.get('anil-accent'); setAccent(['cyan', 'magenta', 'lime', 'amber'].includes(saved) ? saved : 'lime', true);
+    const saved = store.get('anil-accent'); setAccent(['cyan', 'magenta', 'lime', 'amber'].includes(saved) ? saved : 'amber', true);
     resize(); addEventListener('resize', () => { resize(); onScroll(); });
     prepReveal(); techFilter(); expLogs(); certFilter(); github(); gallery(); contact();
     const y = $('#current-year'); if (y) y.textContent = new Date().getFullYear();
